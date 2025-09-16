@@ -1,0 +1,215 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/***********Hovering effect*****************/
+
+
+.nav-item:hover{
+        color: rgb(12, 12, 255); /* Change color on hover */
+        text-decoration: underline; /* Add underline on hover */
+}
+
+
+h6{
+    color: blue;
+}
+
+/*****************Digital Clock**************************/
+h2{
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(122, 107, 107);
+}
+
+.clock{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    
+}
+
+.clock div{
+    margin:5px;
+    position: relative;
+    
+}
+
+.clock span{
+    width: 100px;
+    height: 30px;
+    background-color: slateblue;
+    opacity: .8;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgb( 0,0,0.3);
+    
+}
+
+.clock .text{
+    height: 30px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: darkblue;
+    opacity: .8;
+}
+
+.clock #ampm{
+    bottom: 0;
+    position: absolute;
+    width: 60px;
+    height: 30px;
+    font-size: 20px;
+    background:green;
+}
+
+
+
+.mission{
+    color: rgb(167, 167, 8);
+    margin-top: 15px;
+}
+
+.vision{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.intro{
+    padding: 0 20px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: rgb(7, 7, 51);
+    
+}
+.container{
+    padding: 0 20px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 20px;
+    margin-right: 10px;
+    
+}
+
+.contain{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.activity-table{
+    width: 100%;
+    max-width: 60px;  /* Adjusting width*/
+    margin: 20px auto;  /* Center table on the page*/
+    background-color: #e0f2ff;  /* Light blue background*/
+    border-collapse: collapse;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    
+}
+
+.activity-table th, .activity-table td{
+    padding: 10px;
+    border: 10px solid #b0c4de; /* Light blue border*/
+
+}
+
+.activity-table th{
+    background-color: #0073e6;  /* Dark blue for Header*/
+    color: white;
+}
+
+.welcome{
+    border-radius: 10%;
+}
+
+ul {
+    padding-left: 20px; /* Adjust this value as needed */
+}
+
+li {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+
+
+/****************** MEDIA QUERIES**********************/
+
+/* Smartphones (portrait and landscape) */
+@media only screen and (max-width: 767px) {
+    /* Styles for smartphones */
+    body {
+        font-size: 14px;
+    }
+    header {
+        padding: 10px;
+    }
+    .container {
+        width: 100%;
+        padding: 5px;
+    }
+}
+
+/* Tablets (portrait and landscape) */
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    /* Styles for tablets */
+    body {
+        font-size: 16px;
+    }
+    header {
+        padding: 20px;
+    }
+    .container {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+/* Laptops (standard resolution) */
+@media only screen and (min-width: 1025px) and (max-width: 1440px) {
+    /* Styles for laptops */
+    body {
+        font-size: 18px;
+    }
+    header {
+        padding: 30px;
+    }
+    .container {
+        width: 70%;
+        margin: 0 auto;
+    }
+}
+
+/* Large laptops and desktops */
+@media only screen and (min-width: 1441px) {
+    /* Styles for large laptops and desktops */
+    body {
+        font-size: 20px;
+    }
+    header {
+        padding: 40px;
+    }
+    .container {
+        width: 60%;
+        margin: 0 auto;
+    }
+}
+
+
+
+
+
+
+
+
+
+
